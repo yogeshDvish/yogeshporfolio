@@ -8,7 +8,7 @@ const portfolioData = {
         email: "yogesh.vishwakarma91@outlook.com",
         phone: "+91 9111 253 311",
         location: "Bengaluru, Karnataka",
-        resumeUrl: "https://drive.google.com/file/d/1lifex0aa2FomXLscWPx-yY-DTBw5juY9/view?usp=sharing"
+        resumeUrl: "https://drive.google.com/file/d/1MwdxwGwLfZXnPd1IlRG8iQqk7t79w_5e/view?usp=sharing"
     },
 
     // About Section
