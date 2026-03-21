@@ -4,27 +4,24 @@ const portfolioData = {
         name: "Yogesh Vishwakarma",
         title: "Software Engineer",
         greeting: "Hi, I'm",
-        description: "I build exceptional digital experiences that combine clean code with intuitive design.",
+        description: "2+ years building enterprise web applications in the pharmaceutical domain — from REST APIs and backend logic to responsive frontends.",
         email: "yogesh.vishwakarma91@outlook.com",
         phone: "+91 9111 253 311",
-        location: "Bengaluru, India",
-        resumeUrl: "https://drive.google.com/file/d/1lifex0aa2FomXLscWPx-yY-DTBw5juY9/view?usp=sharing" 
+        location: "Bengaluru, Karnataka",
+        resumeUrl: "https://drive.google.com/file/d/1lifex0aa2FomXLscWPx-yY-DTBw5juY9/view?usp=sharing"
     },
 
     // About Section
     about: {
         paragraphs: [
-            // "[Add your introduction here - Who you are, your passion for software engineering, what drives you in your career]",
-            // "[Add details about your background, education, specializations, or what makes you unique as a software engineer]",
-            // "[Add information about your current role, interests, or what you're currently learning]"
-            "I’m Yogesh Vishwakarma, a Software Engineer with 1.5 years of professional experience, passionate about building scalable, reliable, and user-friendly web applications. I enjoy transforming complex requirements into clean, efficient code and intuitive digital experiences. What drives me is continuous learning, problem-solving, and creating software that delivers meaningful value.",
-            "I hold a Bachelor of Technology in Information Technology and have hands-on experience across the full software development lifecycle. My expertise lies in ASP.NET Core, C#, Entity Framework, SQL Server, and modern frontend technologies such as TypeScript, JavaScript, jQuery, Razor Views, HTML, CSS, and Kendo UI. I have worked on enterprise-level applications in the pharmaceutical domain, focusing on compliance-driven systems, performance optimization, and maintainable architectures. I’m known for writing clean code and building solutions that are both robust and user-friendly.",
-            "Currently, I work as a Software Engineer at Light Pharma Pvt. Ltd., where I contribute to developing and maintaining business-critical applications. I’m actively improving my skills in advanced ASP.NET Core concepts, API optimization, database performance tuning, and modern frontend practices. I’m also exploring better system design patterns and cloud-based solutions to build more scalable and future-ready applications."
+            "I'm Yogesh Vishwakarma, a Software Engineer with 2+ years of professional experience building enterprise web applications in the pharmaceutical domain. I've contributed to regulatory systems including QMS reporting, benefit-risk assessment, and annual product quality review workflows — delivering end-to-end features in production environments.",
+            "My core expertise spans ASP.NET Core, C#, Entity Framework, and SQL Server on the backend, paired with TypeScript, jQuery, Razor Views, and Kendo UI on the frontend. I've designed 20+ REST APIs, built 30+ SQL Server database objects, and developed reusable UI components adopted across entire applications to eliminate duplicate code and ensure consistent behaviour.",
+            "Currently at Light Pharma Pvt. Ltd., I work on compliance-driven applications where reliability and maintainability are non-negotiable. I recently led a migration from .NET 6 to .NET 10 and integrated the Microsoft Teams scheduling API into a production workflow. I'm continuously exploring system design patterns, API optimization, and cloud-based solutions to build more scalable systems."
         ],
         stats: {
-            experience: "1+",
-            projects: "4+",
-            technologies: "9+"
+            experience: "2+",
+            projects: "5+",
+            technologies: "15+"
         }
     },
 
@@ -32,42 +29,35 @@ const portfolioData = {
     experience: [
         {
             title: "Software Engineer",
-            company: "Light Pharma",
-            period: "Mar 2025 - Present",
-            description: "Contributed to full feature development, managing Web APIs, backend logic, and database design and handling for web applications.",
-            technologies: ["ASP .Net", "MS SQL", "Telerik Kendo UI", "C#", "Type Script", "HTML", "CSS"]
-        },
-        {
-            title: "Software Engineer Trainee",
-            company: "Light Pharma",
-            period: "Mar 2024 - Feb 2025",
-            description: "Gained hands-on experience with ASP.NET, contributed to project development, and implemented small features and bug fixes in existing applications.",
-            technologies: ["ASP .Net", "MS SQL", "Telerik Kendo UI", "C#", "Type Script", "HTML", "CSS"]
+            company: "Light Pharma Pvt. Ltd.",
+            period: "Feb 2024 – Present",
+            description: "Contributed to pharmaceutical compliance applications — implementing features for Dashboard, Benefit-Risk Assessment, and APQR modules. Designed 20+ REST APIs and 30+ SQL Server objects. Built reusable Kendo UI components adopted across all TypeScript files. Developed an Admin module with role-based access control, integrated Microsoft Teams scheduling API cutting meeting setup time by ~50%, and migrated the app from .NET 6 to .NET 10.",
+            technologies: ["ASP.NET Core", "C#", "Entity Framework", "TypeScript", "jQuery", "Kendo UI", "MS SQL", "Razor Views", "Azure DevOps"]
         },
         {
             title: "Software Engineer Intern",
-            company: "Light Pharma",
-            period: "Nov 2023 - Feb 2024",
-            description: "As an intern, I worked with ASP.NET and Kendo UI, supported project development, and resolved small bug fixes in production applications.",
-            technologies: ["ASP .Net", "MS SQL", "Telerik Kendo UI", "C#", "Type Script", "HTML", "CSS"]
+            company: "Light Pharma Pvt. Ltd.",
+            period: "Nov 2023 – Feb 2024",
+            description: "Built sample and practice applications to learn application architecture, API development, and database integration. Assisted in the Dashboard project by fixing UI bugs and supporting feature enhancements under senior developer guidance. Gained hands-on experience with Visual Studio, Azure, TFS, and SQL Server Management Studio.",
+            technologies: ["ASP.NET", "C#", "MS SQL", "Kendo UI", "HTML", "CSS", "Git"]
         }
     ],
 
-    // Projects - GitHub Repositories
+    // Projects
     projects: [
         {
             title: "Secure Info",
-            description: "Secure your info like passwords and private text data by entering them,, you'll get a text file as encrypted data you can see your data again by uploading the file in this app.(On Progress)",
+            description: "A React.js web app that encrypts sensitive text data and generates downloadable encrypted files. Uses the Web Crypto API for secure encryption and supports file upload for decryption and content retrieval.",
             image: "assets/Images/SecureInfoHomePage.png",
-            technologies: ["React"],
+            technologies: ["React.js", "Node.js", "Web Crypto API", "Encryption"],
             github: "https://github.com/yogeshDvish/SecureInfo",
-            demo: "https://project1-demo.com"
+            demo: "https://secure-info.netlify.app"
         },
         {
-            title: "Bubble-Game",
-            description: "Simple html css js created game to search showed taget in grid.",
+            title: "Bubble Game",
+            description: "A fast-paced browser game where players find and click the target number from a grid of bubbles before the timer runs out. Built with vanilla HTML, CSS, and JavaScript.",
             image: "assets/Images/Bubble-GameHomePage.png",
-            technologies: ["HTML", "CSS", "JS"],
+            technologies: ["HTML", "CSS", "JavaScript"],
             github: "https://github.com/yogeshDvish/Bubble-Game",
             demo: "https://yogeshdvish.github.io/Bubble-Game/"
         }
@@ -75,12 +65,11 @@ const portfolioData = {
 
     // Skills organized by category
     skills: {
-        "Languages": ["C#", "JavaScript", "Java", "TypeScript"],
-        "Frontend": ["HTML5", "CSS3", "Boot strap", "Telerik Kendo UI"],
-        "Backend": ["Node.js", "ASP.NET"],
-        "Database": ["MS SQL", "Oracle", "MySQL"],
-        "DevOps & Tools": ["Azure", "Git"],
-        //"Other": ["REST APIs", "GraphQL", "WebSockets", "Microservices", "Agile"]
+        "Programming":    ["C#", "TypeScript", "JavaScript", "SQL"],
+        "Backend":        ["ASP.NET Core", "ASP.NET MVC", "Entity Framework", "REST APIs", "LINQ"],
+        "Frontend":       ["jQuery", "Razor Views", "HTML5", "CSS3", "Kendo UI"],
+        "Database":       ["MS SQL Server", "Stored Procedures", "Views", "Functions", "DDL/DML"],
+        "Tools & DevOps": ["Visual Studio", "Azure DevOps", "TFS", "Git", "SSMS"]
     },
 
     // Social Media Links
@@ -96,13 +85,8 @@ const portfolioData = {
             icon: "linkedin"
         },
         {
-            name: "Twitter",
-            url: "https://twitter.com/yourusername",
-            icon: "twitter"
-        },
-        {
             name: "Portfolio",
-            url: "https://yourwebsite.com",
+            url: "https://techportfolioyogesh.netlify.app",
             icon: "globe"
         }
     ]
